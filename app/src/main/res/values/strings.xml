@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Canaries Advisor</string>
+    <string name="main_subtitle">For my next trip to the Canary Islands,\nI am looking for ...</string>
+    <string name="use_or_ignore">Use or Ignore</string>
+    <string name="double_weighted">Double Weighted</string>
+    <string name="recent_island_advice_none">Recent Island Advice: none</string>
+    <string name="reset">Reset</string>
+    <string name="start_retrieval">Start Retrieval</string>
+    <string name="result_intro">Your case-based Canary Islands travel island advice:</string>
+    <string name="score_label">Score:</string>
+    <string name="detailed_results">Detailed Results:</string>
+    <string name="island_image_desc">Island image</string>
+    <string name="done">Done</string>
+
+    <string name="attr_quick_arrival">... a quick arrival</string>
+    <string name="attr_beach_holiday">... a beach holiday</string>
+    <string name="attr_mountain_biking">... mountain biking</string>
+    <string name="attr_nightlife">... nightlife</string>
+    <string name="attr_tranquility">... tranquility</string>
+    <string name="attr_circuit_tour">... doing a circuit tour</string>
+    <string name="attr_surfing">... surfing</string>
+    <string name="attr_diving">... diving</string>
+    <string name="attr_hiking">... hiking</string>
+</resources>
